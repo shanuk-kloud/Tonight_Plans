@@ -187,7 +187,7 @@ export default function Home() {
 
         {/* Footer */}
         <p className="text-gray-400 text-sm mt-10">
-          Four options. One decision. Let fate decide!
+          Four options. One decision. Let fate decide! Made by Shanuka
         </p>
 
       </div>
